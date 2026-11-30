@@ -1,7 +1,7 @@
 {
  "title": "നമ്മുടെ കേരളം",
  "instagram": "kauthukam__",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "items": [
   {
    "id": 1,
@@ -202,6 +202,16 @@
    "lon": 76.64,
    "lat": 10.8,
    "by": "a_d_v_a_i_t________"
+  },
+  {
+   "id": 21,
+   "day": 7,
+   "model": "taj",
+   "name": "താജ് മഹൽ",
+   "place": "മലപ്പുറം",
+   "lon": 75.95,
+   "lat": 11.12,
+   "by": "oru_fan_boy99"
   }
  ]
 }
